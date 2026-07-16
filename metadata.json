@@ -1,0 +1,5 @@
+{
+  "name": "BICMAS LEARN Super Admin",
+  "description": "A comprehensive Super Admin Portal for BICMAS LEARN LMS, featuring platform configuration, user management, SCORM content handling, learning path construction, and AI-driven analytics.",
+  "requestFramePermissions": []
+}
